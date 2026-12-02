@@ -52,7 +52,7 @@ synthetic-data-quality-screening/
 1. Clone the repo and install the requirements: `pip install -r requirements.txt`
 2. Follow [docs/synthetic-data-generation.md](docs/synthetic-data-generation.md) to generate your dataset. Join the team's OpenAI project (the team lead sends the invite) and create your own API key there.
 3. Check your data: `python -m src.validate data/raw/yourname.jsonl` and then `python -m src.check_data data/raw/yourname.jsonl`
-4. Apply your filtering method and compare results with the team.
+4. Implement your assigned filter, then follow the [Qwen3.5-9B fine-tuning guide](docs/qwen-fine-tuning.md) to train your adapter on Modal and compare results with the team.
 
 All data uses one JSONL format: `id`, `instruction` and `output` are required, and `input` and `meta` are optional.
 
