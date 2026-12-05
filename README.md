@@ -28,7 +28,7 @@ synthetic-data-quality-screening/
 ├── docs/
 │   └── synthetic-data-generation.md   # step-by-step guide for making your dataset
 ├── notebooks/
-│   └── batch_data_generator.ipynb     # generates your dataset with the OpenAI Batch API
+│   └── batch_data_generator_ORIGINAL.ipynb     # generates your dataset with the OpenAI Batch API
 ├── prompts/                   # prompt templates for each generation method
 ├── data/
 │   ├── raw/                   # one file per team member: data/raw/yourname.jsonl

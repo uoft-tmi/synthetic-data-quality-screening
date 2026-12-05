@@ -2,7 +2,7 @@
 pyyaml>=6.0
 tqdm>=4.66
 
-# Data generation notebook (notebooks/batch_data_generator.ipynb)
+# Data generation notebook (notebooks/batch_data_generator_ORIGINAL.ipynb)
 openai>=1.66        # needs the Responses API and the Batch API
 ipykernel           # lets VS Code run the notebook
 

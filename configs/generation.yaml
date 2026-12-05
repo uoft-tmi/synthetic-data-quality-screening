@@ -1,6 +1,6 @@
 # Shared settings for generating synthetic data.
 # Everyone should use the same values so the comparison stays fair.
-# The generation notebook (notebooks/batch_data_generator.ipynb) has matching settings in its
+# The generation notebook (notebooks/batch_data_generator_ORIGINAL.ipynb) has matching settings in its
 # Section 2 (MODEL, METHOD) and Section 6 (TOTAL_EXAMPLES). Keep them in step with this file.
 
 method: self_instruct                      # self_instruct | evol_instruct | magpie

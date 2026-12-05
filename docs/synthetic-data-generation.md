@@ -96,12 +96,12 @@ OpenAI's pages change from time to time. If a step doesn't match what you see, c
 
 ## 4. Route A: the notebook (API)
 
-The notebook is `notebooks/batch_data_generator.ipynb`. It uses OpenAI's **Batch API**: you submit one job with all your requests, it runs on OpenAI's servers (up to 24 hours), and you collect the results afterwards. You do not need a GPU and you can close VS Code while it runs.
+The notebook is `notebooks/batch_data_generator_ORIGINAL.ipynb`. It uses OpenAI's **Batch API**: you submit one job with all your requests, it runs on OpenAI's servers (up to 24 hours), and you collect the results afterwards. You do not need a GPU and you can close VS Code while it runs.
 
 ### Setup
 
 1. Open the repository folder in VS Code and install the **Python** and **Jupyter** extensions.
-2. Open `notebooks/batch_data_generator.ipynb` and select the Python kernel from the `.venv` you created (VS Code may offer to install `ipykernel`).
+2. Open `notebooks/batch_data_generator_ORIGINAL.ipynb` and select the Python kernel from the `.venv` you created (VS Code may offer to install `ipykernel`).
 3. Run the cells **one at a time**. Do not use "Run All", because some cells start paid jobs.
 
 *Optional:* if you would rather not type the key into the prompt, set it as an environment variable in the terminal before opening VS Code from that same terminal. On macOS and Linux: `export OPENAI_API_KEY="..."` then `code .`. On Windows PowerShell: `$env:OPENAI_API_KEY="..."` then `code .`. The notebook uses the variable if it is set.
