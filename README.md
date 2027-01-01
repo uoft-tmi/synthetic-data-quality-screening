@@ -80,6 +80,7 @@ Then open a pull request into `main` on GitHub. Run `python -m src.validate` and
 | 4 | Multi-dimensional quality assessment | Scores several dimensions at once, such as quality, complexity and diversity | [DEITA](https://arxiv.org/abs/2312.15685), [QDIT](https://arxiv.org/abs/2311.14736), [MIG](https://arxiv.org/abs/2504.13835) |
 | 5 | Difficulty-based filtering | Keeps examples in a useful difficulty range, using signals like the Instruction-Following Difficulty (IFD) score | [Cherry LLM / IFD](https://arxiv.org/abs/2308.12032), [Superfiltering](https://arxiv.org/abs/2402.00530) |
 | 6 | Bilevel filtering | Jointly optimizes the data selector and the downstream model | [SEAL](https://arxiv.org/abs/2410.07471), [ScaleBiO](https://arxiv.org/abs/2406.19976) |
+| 7 | Classifier-Based Filtering | Trains a binary classifier to score using a labelled dataset, then uses it to score examples | [GPT-3](https://arxiv.org/abs/2005.14165) |
 
 ## References
 
@@ -123,3 +124,9 @@ Then open a pull request into `main` on GitHub. Run `python -m src.validate` and
 - Explainer: [Bilevel Optimization Portal](https://bi-level.org/introduction-to-bilevel-optimization/)
 - Papers: [SEAL](https://arxiv.org/abs/2410.07471) (ICLR 2025) · [ScaleBiO](https://arxiv.org/abs/2406.19976) (ACL 2024)
 - Code: [SEAL](https://github.com/hanshen95/SEAL)
+
+### 7. Classifier-based filtering
+
+- Explainer: [NVIDIA NeMo Curator, quality assessment](https://docs.nvidia.com/nemo/curator/v26.02/curate-text/process-data/quality-assessment/classifier)
+- Papers: [GPT-3](https://arxiv.org/abs/2005.14165)
+- Code: [Language AI Handbook](https://mbrenndoerfer.com/writing/content-filtering/implementation-a-classification-based-content-filter) · [fastText](https://github.com/facebookresearch/fasttext) · [NVIDIA NeMo Curator](https://docs.nvidia.com/nemo/curator/v26.02/curate-text/process-data/quality-assessment/classifier)
